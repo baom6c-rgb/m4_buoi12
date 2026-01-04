@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog AJAX - CodeGym</title>
+
+  <link rel="stylesheet" href="index.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="index.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">📘 Blog Công Nghệ</h1>
+
+    <div class="search-bar">
+      <input id="keyword" type="text" placeholder="Nhập từ khóa để tìm bài viết..." />
+      <button id="search-btn">🔎 Tìm kiếm</button>
+    </div>
+
+    <div id="posts" class="posts"></div>
+
+    <div class="footer-actions">
+      <button id="load-more" class="load-more">⬇ Tải thêm</button>
+    </div>
+  </div>
+</body>
+</html>

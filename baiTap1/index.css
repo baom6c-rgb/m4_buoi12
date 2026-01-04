@@ -1,0 +1,61 @@
+:root{
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --muted:#7a8696;
+  --accent:#2563eb;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, "Segoe UI", Roboto, Arial;
+  background:var(--bg);
+  color:#222;
+}
+.container{
+  max-width:900px;
+  margin:40px auto;
+  padding:0 16px;
+}
+.title{
+  text-align:center;
+  font-size:34px;
+  margin-bottom:18px;
+  color:#123;
+}
+.search-bar{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+.search-bar input{
+  flex:1;
+  padding:14px 16px;
+  border-radius:10px;
+  border:1px solid #e2e8f0;
+  font-size:16px;
+  background:#fff;
+}
+.search-bar button{
+  padding:12px 18px;
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+}
+.posts{display:block; gap:16px}
+.post-card{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(18,35,60,0.06);
+  margin-bottom:16px;
+}
+.post-title{font-size:20px;font-weight:700;color:#0b2b4a;margin-bottom:8px}
+.post-summary{color:var(--muted);margin-bottom:12px}
+.post-meta{font-size:14px;color:#506068}
+.footer-actions{text-align:center;margin:22px 0}
+.load-more{
+  padding:10px 20px;border-radius:10px;border:none;background:#10b981;color:#fff;font-weight:600;cursor:pointer;
+}
